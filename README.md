@@ -11,9 +11,8 @@ Includes **EDA utilities**, robust **training pipeline**, **class imbalance hand
 
 ```
 📂 chest_xray_classification
- ├── 📄 main_resnet_pipeline.py     # EDA + training + evaluation + test
+ ├── 📄 chestXrayBinaryClassificationv1.py     # EDA + training + evaluation + test
  ├── 📄 README.md                   # This file
- ├── 📄 best_model.pt               # Best checkpoint (macro-F1 on val)
  └── 📂 outputs/                    # Plots
 ```
 
@@ -181,7 +180,12 @@ Example console line per epoch:
 * **AUC-ROC is `None`**: happens if only one class appears in `y_true` of the current fold/batch; ensure both classes are present in validation/test.
 
 ---
+## Results
+![Demo](outputs/results_metrics.png)
+![Demo](outputs/predictionresult.png)
+![Demo](outputs/console_results.png)
 
+---
 ## ✒️ References
 
 * Dataset format inspired by: Kaggle Chest X-ray datasets (e.g., NIH/RSNA splits).
